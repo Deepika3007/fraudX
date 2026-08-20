@@ -1,0 +1,8 @@
+{
+  "name": "Real-Time Fraud Detection Engine",
+  "description": "AI-powered transaction monitoring, Bloom filter lookup, graph BFS network analysis, and real-time fraud risk scoring dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
